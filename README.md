@@ -3,6 +3,7 @@ Hi, I'm Hexagon! I build open source tools, many of them small and dependency-fr
 ### Libraries
 
 - [Croner](https://github.com/hexagon/croner) - Cron parser/scheduler. ESM. Node, Deno, Bun, Browser. No dependencies. Also available for [Rust](https://github.com/hexagon/croner-rust), [Python](https://github.com/hexagon/croner-py), [.NET](https://github.com/hexagon/croner-dotnet) and [C++](https://github.com/hexagon/croner-cpp).
+- [OCPS](https://github.com/open-source-cron/ocps) - Open Cron Pattern Specification. A common, versioned standard for cron syntax, which Croner follows.
 - [Base64](https://github.com/hexagon/base64) - Base64 and Base64url to string or ArrayBuffer. ESM. Node, Deno, Bun, Browser. No dependencies.
 - [Thinker](https://github.com/hexagon/thinker-fts) - Fast and extendible full-text search engine for JavaScript.
 - [windows-service](https://github.com/hexagon/windows-service) - Run a Deno application as a Windows service, without external tools.
