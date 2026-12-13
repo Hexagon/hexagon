@@ -4,16 +4,9 @@ I build open source tools, many of them small and dependency-free. Croner and Ba
 
 ### ⏰ The Croner family
 
-One cron syntax, many languages. All of them follow [OCPS](https://github.com/open-source-cron/ocps), the Open Cron Pattern Specification: a common, versioned standard for cron syntax.
+[Croner](https://github.com/hexagon/croner) - Cron parser and scheduler for JavaScript and TypeScript. Node, Deno, Bun and the browser. No dependencies.
 
-| Language | Package | |
-| --- | --- | --- |
-| JavaScript / TypeScript | [croner](https://github.com/hexagon/croner) | Parser and scheduler. Node, Deno, Bun and the browser. No dependencies. |
-| Rust | [croner-rust](https://github.com/hexagon/croner-rust) | Parser and evaluator. |
-| Rust | [croner-scheduler-rust](https://github.com/hexagon/croner-scheduler-rust) | Threaded job scheduler built on croner-rust. |
-| Python | [croner-py](https://github.com/hexagon/croner-py) | Python port. |
-| .NET | [croner-dotnet](https://github.com/hexagon/croner-dotnet) | C# port. |
-| C++ | [croner-cpp](https://github.com/hexagon/croner-cpp) | C++ port. |
+Also available for [Rust](https://github.com/hexagon/croner-rust) (plus a [threaded scheduler](https://github.com/hexagon/croner-scheduler-rust)), [Python](https://github.com/hexagon/croner-py), [.NET](https://github.com/hexagon/croner-dotnet) and [C++](https://github.com/hexagon/croner-cpp). All of them follow [OCPS](https://github.com/open-source-cron/ocps), the Open Cron Pattern Specification: a common, versioned standard for cron syntax.
 
 ### 📦 Libraries
 
